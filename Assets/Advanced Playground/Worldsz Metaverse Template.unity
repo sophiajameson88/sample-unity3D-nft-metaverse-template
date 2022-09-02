@@ -564,7 +564,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 12574702}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -584,7 +584,7 @@ Transform:
   - {fileID: 1373420024}
   - {fileID: 1883663343}
   m_Father: {fileID: 822283478}
-  m_RootOrder: 3
+  m_RootOrder: 8
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &12999047
 PrefabInstance:
@@ -9866,6 +9866,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8081701492894781342, guid: 9b233f48442d20d4dbdf888809149a17, type: 3}
   m_PrefabInstance: {fileID: 833409902}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &151469281 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -7981514964708312862, guid: d8d4fbb7e8f6015499f22f91893adf32, type: 3}
+  m_PrefabInstance: {fileID: 847012208}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &151477863
 GameObject:
   m_ObjectHideFlags: 0
@@ -17584,8 +17589,8 @@ MonoBehaviour:
   _mintCustom: {fileID: 282242134}
   output: {fileID: 1182330517}
   Panel: {fileID: 807693551}
-  animator: {fileID: 0}
-  objectTransform: {fileID: 0}
+  animator: {fileID: 847012210}
+  objectTransform: {fileID: 1032782854}
   targetTransform: {fileID: 1032782854}
   velocity: {x: 0.41, y: 1.49, z: 0.91}
   Aftermint:
@@ -51956,12 +51961,12 @@ Transform:
   - {fileID: 1279699446}
   - {fileID: 442963011}
   - {fileID: 720374396}
-  - {fileID: 12574703}
   - {fileID: 1066949441}
-  - {fileID: 1675931801}
-  - {fileID: 23796744}
-  - {fileID: 1194887871}
   - {fileID: 949509176}
+  - {fileID: 1194887871}
+  - {fileID: 23796744}
+  - {fileID: 1675931801}
+  - {fileID: 12574703}
   m_Father: {fileID: 0}
   m_RootOrder: 6
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -54086,6 +54091,26 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -6601043233671942095, guid: d8d4fbb7e8f6015499f22f91893adf32, type: 3}
   m_PrefabInstance: {fileID: 847012208}
   m_PrefabAsset: {fileID: 0}
+--- !u!95 &847012210
+Animator:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 151469281}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 5c7cb47b584450a498e52680f8207ca2, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorControllerStateOnDisable: 0
 --- !u!4 &847456025 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8081701492894781342, guid: 9b233f48442d20d4dbdf888809149a17, type: 3}
@@ -62015,7 +62040,7 @@ Transform:
   - {fileID: 1953130252}
   - {fileID: 1345925394}
   m_Father: {fileID: 822283478}
-  m_RootOrder: 8
+  m_RootOrder: 4
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &949623224 stripped
 Transform:
@@ -70366,7 +70391,7 @@ Transform:
   - {fileID: 1113768102}
   - {fileID: 1176129054}
   m_Father: {fileID: 822283478}
-  m_RootOrder: 4
+  m_RootOrder: 3
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &1067759263 stripped
 Transform:
@@ -78556,7 +78581,7 @@ Transform:
   - {fileID: 1136752262}
   - {fileID: 37581292}
   m_Father: {fileID: 822283478}
-  m_RootOrder: 7
+  m_RootOrder: 5
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &1195139987 stripped
 Transform:
@@ -79959,7 +79984,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -0.0001296997}
+  m_AnchoredPosition: {x: 0, y: -0.00012779236}
   m_SizeDelta: {x: 0, y: 28}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!4 &1212873315 stripped
@@ -84668,7 +84693,7 @@ MonoBehaviour:
       m_Calls: []
   onEnable: 0
   debugErrorLog: 1
-  debugLogRawApiResponse: 1
+  debugLogRawApiResponse: 0
   NFTs:
     response: OK
     nfts:
@@ -105131,7 +105156,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 1805921010}
   m_Direction: 2
   m_Value: 0
-  m_Size: 0.8133334
+  m_Size: 1
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -118203,7 +118228,7 @@ Transform:
   - {fileID: 2098060610}
   - {fileID: 1332184330}
   m_Father: {fileID: 822283478}
-  m_RootOrder: 5
+  m_RootOrder: 7
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1676004155
 PrefabInstance:
