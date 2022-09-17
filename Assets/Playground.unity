@@ -17579,6 +17579,17 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9b233f48442d20d4dbdf888809149a17, type: 3}
+--- !u!114 &259712810 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8904510563639761691, guid: 1cd78a0a2133efa4a8b1b517cce8d364, type: 3}
+  m_PrefabInstance: {fileID: 8904510561987372970}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!4 &262457389 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8081701492894781342, guid: 9b233f48442d20d4dbdf888809149a17, type: 3}
@@ -24476,45 +24487,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9b233f48442d20d4dbdf888809149a17, type: 3}
---- !u!1 &361281896 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 8904510561760321218, guid: 1cd78a0a2133efa4a8b1b517cce8d364, type: 3}
-  m_PrefabInstance: {fileID: 8904510561987372970}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &361281901
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 361281896}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d1ad63ecc15a2c945a067180e1eb9bdb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _mintCustom: {fileID: 0}
-  output: {fileID: 1182330517}
-  Panel: {fileID: 0}
-  animator: {fileID: 0}
-  objectToTransformAfterSuccess: {fileID: 0}
-  targetTransformForTheObject: {fileID: 0}
-  velocity: {x: 0.41, y: 1.49, z: 0.91}
-  Aftermint:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
-        m_CallState: 2
 --- !u!4 &363707779 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8081701492894781342, guid: 9b233f48442d20d4dbdf888809149a17, type: 3}
@@ -68807,6 +68779,296 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9b233f48442d20d4dbdf888809149a17, type: 3}
+--- !u!1 &977757516
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 977757518}
+  - component: {fileID: 977757517}
+  m_Layer: 0
+  m_Name: NFT Data | of an Account
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &977757517
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 977757516}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35b30caaa460dbc4d8208fb64555b802, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  chain: 2
+  address: 0xdda30ecbacd4ccd1f9f6fad86753d2c0e3293909
+  contract_address: 
+  include: 1
+  continuation: 
+  afterSuccess:
+    m_PersistentCalls:
+      m_Calls: []
+  afterError:
+    m_PersistentCalls:
+      m_Calls: []
+  onEnable: 0
+  debugErrorLog: 1
+  debugLogRawApiResponse: 0
+  NFTs:
+    response: OK
+    nfts:
+    - name: NFTPort.xyz_Gaming SDK_TEST_Hye1Kim
+      chain: 
+      metadata:
+        name: NFTPort.xyz_Gaming SDK_TEST_Hye1Kim
+        description: NFTPort.xyz_Gaming SDK_TEST_Hye1Kim - 1
+        image: https://ipfs.io/ipfs/bafkreigryetz3ww3sh5c7ve2aqd6qxvy5nwfoynqam3dfjl3qm5q6rmjxa
+        edition: 0
+        traits: []
+        attributes: []
+        compiler: 
+        background_color: 
+        external_url: 
+        animation_url: 
+        dna: 
+        id: 
+        properties: []
+        seller_fee_basis_points: 0
+        symbol: 
+        collection:
+          family: 
+          name: 
+        thumbnail_url: 
+        cached_thumbnail_url: 
+        banner_url: 
+        cached_banner_url: 
+        external_link: 
+        destination_url: 
+        first_name: 
+        image_card: 
+        image_transparent: 
+        last_name: 
+        short_name: 
+      description: NFTPort.xyz_Gaming SDK_TEST_Hye1Kim - 1
+      creator_address: 0xdda30ecbacd4ccd1f9f6fad86753d2c0e3293909
+      mint_address: 
+      collection_id: 
+      on_chain_collection_key: 
+      owner: 
+      file_url: https://ipfs.io/ipfs/bafkreigryetz3ww3sh5c7ve2aqd6qxvy5nwfoynqam3dfjl3qm5q6rmjxa
+      cached_file_url: https://storage.googleapis.com/sentinel-nft/raw-assets/d1c1279ddadb91fa2fd49a0407e85eb8eb6c5761b0033632a57b833b0f4589b8.svg+xml
+      animation_url: 
+      cached_animation_url: 
+      mint_date: 
+      file_information:
+        height: 0
+        width: 0
+        file_size: 0
+      updated_date: 
+      metadata_url: ipfs://bafkreidezxnjqbrhjn2cdzu6gl7ya5q2hv4wcwse3bjgwndckzyiwiyahy
+      token_id: 16210
+      contract_address: 0x911910e4ecc5eef8c1b35cac7c2e159bfa88db59
+      contract_type: 
+      creators: []
+      royalties: []
+      signatures: []
+      total: 0
+      assets:
+        image_texture: {fileID: 0}
+        audioClip: {fileID: 0}
+        videoClip: {fileID: 0}
+        animation: {fileID: 0}
+        gameObject: {fileID: 0}
+        mesh: {fileID: 0}
+    - name: NFTPort.xyz_Gaming SDK
+      chain: 
+      metadata:
+        name: NFTPort.xyz_Gaming SDK
+        description: Fast track your NFT Game Development with NFTPort's Unity SDK.
+          https://github.com/nftport/nftport-unity.git
+        image: https://ipfs.io/ipfs/bafkreidcgbheshn5dxoegjlpd3mvlo2ue5s6k2ifa2kw3le7thmhnjsn2q
+        edition: 0
+        traits: []
+        attributes: []
+        compiler: 
+        background_color: 
+        external_url: 
+        animation_url: 
+        dna: 
+        id: 
+        properties: []
+        seller_fee_basis_points: 0
+        symbol: 
+        collection:
+          family: 
+          name: 
+        thumbnail_url: 
+        cached_thumbnail_url: 
+        banner_url: 
+        cached_banner_url: 
+        external_link: 
+        destination_url: 
+        first_name: 
+        image_card: 
+        image_transparent: 
+        last_name: 
+        short_name: 
+      description: Fast track your NFT Game Development with NFTPort's Unity SDK.
+        https://github.com/nftport/nftport-unity.git
+      creator_address: 0xdda30ecbacd4ccd1f9f6fad86753d2c0e3293909
+      mint_address: 
+      collection_id: 
+      on_chain_collection_key: 
+      owner: 
+      file_url: https://ipfs.io/ipfs/bafkreidcgbheshn5dxoegjlpd3mvlo2ue5s6k2ifa2kw3le7thmhnjsn2q
+      cached_file_url: https://storage.googleapis.com/sentinel-nft/raw-assets/62304e491dbd1ddc43256f1ed955bb542765e5690506956dac9f99d876a64dd4.png
+      animation_url: 
+      cached_animation_url: 
+      mint_date: 
+      file_information:
+        height: 0
+        width: 0
+        file_size: 0
+      updated_date: 
+      metadata_url: ipfs://bafkreibs4x3h6fvediznlsbd5tauu37wv5gnquzhkrebfpibm5pcoj6u6e
+      token_id: 16217
+      contract_address: 0x911910e4ecc5eef8c1b35cac7c2e159bfa88db59
+      contract_type: 
+      creators: []
+      royalties: []
+      signatures: []
+      total: 0
+      assets:
+        image_texture: {fileID: 0}
+        audioClip: {fileID: 0}
+        videoClip: {fileID: 0}
+        animation: {fileID: 0}
+        gameObject: {fileID: 0}
+        mesh: {fileID: 0}
+    nft:
+      name: 
+      chain: 
+      metadata:
+        name: 
+        description: 
+        image: 
+        edition: 0
+        traits: []
+        attributes: []
+        compiler: 
+        background_color: 
+        external_url: 
+        animation_url: 
+        dna: 
+        id: 
+        properties: []
+        seller_fee_basis_points: 0
+        symbol: 
+        collection:
+          family: 
+          name: 
+        thumbnail_url: 
+        cached_thumbnail_url: 
+        banner_url: 
+        cached_banner_url: 
+        external_link: 
+        destination_url: 
+        first_name: 
+        image_card: 
+        image_transparent: 
+        last_name: 
+        short_name: 
+      description: 
+      creator_address: 
+      mint_address: 
+      collection_id: 
+      on_chain_collection_key: 
+      owner: 
+      file_url: 
+      cached_file_url: 
+      animation_url: 
+      cached_animation_url: 
+      mint_date: 
+      file_information:
+        height: 0
+        width: 0
+        file_size: 0
+      updated_date: 
+      metadata_url: 
+      token_id: 
+      contract_address: 
+      contract_type: 
+      creators: []
+      royalties: []
+      signatures: []
+      total: 0
+      assets:
+        image_texture: {fileID: 0}
+        audioClip: {fileID: 0}
+        videoClip: {fileID: 0}
+        animation: {fileID: 0}
+        gameObject: {fileID: 0}
+        mesh: {fileID: 0}
+    contract:
+      name: 
+      symbol: 
+      type: 
+      metadata:
+        name: 
+        description: 
+        image: 
+        edition: 0
+        traits: []
+        attributes: []
+        compiler: 
+        background_color: 
+        external_url: 
+        animation_url: 
+        dna: 
+        id: 
+        properties: []
+        seller_fee_basis_points: 0
+        symbol: 
+        collection:
+          family: 
+          name: 
+        thumbnail_url: 
+        cached_thumbnail_url: 
+        banner_url: 
+        cached_banner_url: 
+        external_link: 
+        destination_url: 
+        first_name: 
+        image_card: 
+        image_transparent: 
+        last_name: 
+        short_name: 
+    owner: 
+    total: 2
+    continuation: 
+--- !u!4 &977757518
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 977757516}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 20
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &978106992
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -88994,7 +89256,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1252920809}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: 0.5325322, z: -0, w: 0.84640974}
   m_LocalPosition: {x: 0, y: 0, z: 8.29}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -89014,7 +89276,7 @@ Transform:
   - {fileID: 182320240}
   m_Father: {fileID: 0}
   m_RootOrder: 2
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 64.353, z: 0}
 --- !u!114 &1252920817
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -110372,7 +110634,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1453678488}
   - component: {fileID: 1453678491}
-  - component: {fileID: 1453678490}
   - component: {fileID: 1453678489}
   m_Layer: 0
   m_Name: NFTImageCamera
@@ -110429,14 +110690,6 @@ MonoBehaviour:
   m_RequiresDepthTexture: 0
   m_RequiresColorTexture: 0
   m_Version: 2
---- !u!81 &1453678490
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1453678487}
-  m_Enabled: 1
 --- !u!20 &1453678491
 Camera:
   m_ObjectHideFlags: 0
@@ -127882,7 +128135,7 @@ MonoBehaviour:
   - {fileID: 997825201}
   - {fileID: 1442685603}
   - {fileID: 2062969422}
-  - {fileID: 0}
+  - {fileID: 259712810}
   AddressInputField: {fileID: 2138652531}
   _connectPlayerWallet: {fileID: 1703860484}
 --- !u!4 &1703860486 stripped
@@ -158883,6 +159136,7 @@ GameObject:
   - component: {fileID: 8944336656349189698}
   - component: {fileID: 8944336656349189701}
   - component: {fileID: 8944336656349189702}
+  - component: {fileID: 8944336656349189703}
   m_Layer: 0
   m_Name: MainCamera
   m_TagString: MainCamera
@@ -159004,3 +159258,36 @@ MonoBehaviour:
   m_CameraActivatedEvent:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &8944336656349189703
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8944336656349189697}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_RenderShadows: 1
+  m_RequiresDepthTextureOption: 2
+  m_RequiresOpaqueTextureOption: 2
+  m_CameraType: 0
+  m_Cameras: []
+  m_RendererIndex: -1
+  m_VolumeLayerMask:
+    serializedVersion: 2
+    m_Bits: 1
+  m_VolumeTrigger: {fileID: 0}
+  m_VolumeFrameworkUpdateModeOption: 2
+  m_RenderPostProcessing: 0
+  m_Antialiasing: 0
+  m_AntialiasingQuality: 2
+  m_StopNaN: 0
+  m_Dithering: 0
+  m_ClearDepth: 1
+  m_AllowXRRendering: 1
+  m_RequiresDepthTexture: 0
+  m_RequiresColorTexture: 0
+  m_Version: 2
