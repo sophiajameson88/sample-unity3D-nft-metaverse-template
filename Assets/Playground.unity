@@ -18713,7 +18713,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -83.11899, y: -42.5}
+  m_AnchoredPosition: {x: -83.1189, y: -42.5}
   m_SizeDelta: {x: 108.162, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &281404794
@@ -23166,7 +23166,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -82.6, y: -56}
+  m_AnchoredPosition: {x: -82.6001, y: -56}
   m_SizeDelta: {x: 130.8232, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &341493372
@@ -36775,7 +36775,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -44.999878, y: 265.3}
+  m_AnchoredPosition: {x: -45, y: 265.30005}
   m_SizeDelta: {x: 30, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &529495115
@@ -68779,296 +68779,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9b233f48442d20d4dbdf888809149a17, type: 3}
---- !u!1 &977757516
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 977757518}
-  - component: {fileID: 977757517}
-  m_Layer: 0
-  m_Name: NFT Data | of an Account
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &977757517
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 977757516}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 35b30caaa460dbc4d8208fb64555b802, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  chain: 2
-  address: 0xdda30ecbacd4ccd1f9f6fad86753d2c0e3293909
-  contract_address: 
-  include: 1
-  continuation: 
-  afterSuccess:
-    m_PersistentCalls:
-      m_Calls: []
-  afterError:
-    m_PersistentCalls:
-      m_Calls: []
-  onEnable: 0
-  debugErrorLog: 1
-  debugLogRawApiResponse: 0
-  NFTs:
-    response: OK
-    nfts:
-    - name: NFTPort.xyz_Gaming SDK_TEST_Hye1Kim
-      chain: 
-      metadata:
-        name: NFTPort.xyz_Gaming SDK_TEST_Hye1Kim
-        description: NFTPort.xyz_Gaming SDK_TEST_Hye1Kim - 1
-        image: https://ipfs.io/ipfs/bafkreigryetz3ww3sh5c7ve2aqd6qxvy5nwfoynqam3dfjl3qm5q6rmjxa
-        edition: 0
-        traits: []
-        attributes: []
-        compiler: 
-        background_color: 
-        external_url: 
-        animation_url: 
-        dna: 
-        id: 
-        properties: []
-        seller_fee_basis_points: 0
-        symbol: 
-        collection:
-          family: 
-          name: 
-        thumbnail_url: 
-        cached_thumbnail_url: 
-        banner_url: 
-        cached_banner_url: 
-        external_link: 
-        destination_url: 
-        first_name: 
-        image_card: 
-        image_transparent: 
-        last_name: 
-        short_name: 
-      description: NFTPort.xyz_Gaming SDK_TEST_Hye1Kim - 1
-      creator_address: 0xdda30ecbacd4ccd1f9f6fad86753d2c0e3293909
-      mint_address: 
-      collection_id: 
-      on_chain_collection_key: 
-      owner: 
-      file_url: https://ipfs.io/ipfs/bafkreigryetz3ww3sh5c7ve2aqd6qxvy5nwfoynqam3dfjl3qm5q6rmjxa
-      cached_file_url: https://storage.googleapis.com/sentinel-nft/raw-assets/d1c1279ddadb91fa2fd49a0407e85eb8eb6c5761b0033632a57b833b0f4589b8.svg+xml
-      animation_url: 
-      cached_animation_url: 
-      mint_date: 
-      file_information:
-        height: 0
-        width: 0
-        file_size: 0
-      updated_date: 
-      metadata_url: ipfs://bafkreidezxnjqbrhjn2cdzu6gl7ya5q2hv4wcwse3bjgwndckzyiwiyahy
-      token_id: 16210
-      contract_address: 0x911910e4ecc5eef8c1b35cac7c2e159bfa88db59
-      contract_type: 
-      creators: []
-      royalties: []
-      signatures: []
-      total: 0
-      assets:
-        image_texture: {fileID: 0}
-        audioClip: {fileID: 0}
-        videoClip: {fileID: 0}
-        animation: {fileID: 0}
-        gameObject: {fileID: 0}
-        mesh: {fileID: 0}
-    - name: NFTPort.xyz_Gaming SDK
-      chain: 
-      metadata:
-        name: NFTPort.xyz_Gaming SDK
-        description: Fast track your NFT Game Development with NFTPort's Unity SDK.
-          https://github.com/nftport/nftport-unity.git
-        image: https://ipfs.io/ipfs/bafkreidcgbheshn5dxoegjlpd3mvlo2ue5s6k2ifa2kw3le7thmhnjsn2q
-        edition: 0
-        traits: []
-        attributes: []
-        compiler: 
-        background_color: 
-        external_url: 
-        animation_url: 
-        dna: 
-        id: 
-        properties: []
-        seller_fee_basis_points: 0
-        symbol: 
-        collection:
-          family: 
-          name: 
-        thumbnail_url: 
-        cached_thumbnail_url: 
-        banner_url: 
-        cached_banner_url: 
-        external_link: 
-        destination_url: 
-        first_name: 
-        image_card: 
-        image_transparent: 
-        last_name: 
-        short_name: 
-      description: Fast track your NFT Game Development with NFTPort's Unity SDK.
-        https://github.com/nftport/nftport-unity.git
-      creator_address: 0xdda30ecbacd4ccd1f9f6fad86753d2c0e3293909
-      mint_address: 
-      collection_id: 
-      on_chain_collection_key: 
-      owner: 
-      file_url: https://ipfs.io/ipfs/bafkreidcgbheshn5dxoegjlpd3mvlo2ue5s6k2ifa2kw3le7thmhnjsn2q
-      cached_file_url: https://storage.googleapis.com/sentinel-nft/raw-assets/62304e491dbd1ddc43256f1ed955bb542765e5690506956dac9f99d876a64dd4.png
-      animation_url: 
-      cached_animation_url: 
-      mint_date: 
-      file_information:
-        height: 0
-        width: 0
-        file_size: 0
-      updated_date: 
-      metadata_url: ipfs://bafkreibs4x3h6fvediznlsbd5tauu37wv5gnquzhkrebfpibm5pcoj6u6e
-      token_id: 16217
-      contract_address: 0x911910e4ecc5eef8c1b35cac7c2e159bfa88db59
-      contract_type: 
-      creators: []
-      royalties: []
-      signatures: []
-      total: 0
-      assets:
-        image_texture: {fileID: 0}
-        audioClip: {fileID: 0}
-        videoClip: {fileID: 0}
-        animation: {fileID: 0}
-        gameObject: {fileID: 0}
-        mesh: {fileID: 0}
-    nft:
-      name: 
-      chain: 
-      metadata:
-        name: 
-        description: 
-        image: 
-        edition: 0
-        traits: []
-        attributes: []
-        compiler: 
-        background_color: 
-        external_url: 
-        animation_url: 
-        dna: 
-        id: 
-        properties: []
-        seller_fee_basis_points: 0
-        symbol: 
-        collection:
-          family: 
-          name: 
-        thumbnail_url: 
-        cached_thumbnail_url: 
-        banner_url: 
-        cached_banner_url: 
-        external_link: 
-        destination_url: 
-        first_name: 
-        image_card: 
-        image_transparent: 
-        last_name: 
-        short_name: 
-      description: 
-      creator_address: 
-      mint_address: 
-      collection_id: 
-      on_chain_collection_key: 
-      owner: 
-      file_url: 
-      cached_file_url: 
-      animation_url: 
-      cached_animation_url: 
-      mint_date: 
-      file_information:
-        height: 0
-        width: 0
-        file_size: 0
-      updated_date: 
-      metadata_url: 
-      token_id: 
-      contract_address: 
-      contract_type: 
-      creators: []
-      royalties: []
-      signatures: []
-      total: 0
-      assets:
-        image_texture: {fileID: 0}
-        audioClip: {fileID: 0}
-        videoClip: {fileID: 0}
-        animation: {fileID: 0}
-        gameObject: {fileID: 0}
-        mesh: {fileID: 0}
-    contract:
-      name: 
-      symbol: 
-      type: 
-      metadata:
-        name: 
-        description: 
-        image: 
-        edition: 0
-        traits: []
-        attributes: []
-        compiler: 
-        background_color: 
-        external_url: 
-        animation_url: 
-        dna: 
-        id: 
-        properties: []
-        seller_fee_basis_points: 0
-        symbol: 
-        collection:
-          family: 
-          name: 
-        thumbnail_url: 
-        cached_thumbnail_url: 
-        banner_url: 
-        cached_banner_url: 
-        external_link: 
-        destination_url: 
-        first_name: 
-        image_card: 
-        image_transparent: 
-        last_name: 
-        short_name: 
-    owner: 
-    total: 2
-    continuation: 
---- !u!4 &977757518
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 977757516}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_RootOrder: 20
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &978106992
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -72364,7 +72074,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7245428943005416994, guid: ac386fd41675d5b47bbd6996276a38fd, type: 3}
       propertyPath: afterSuccess.m_PersistentCalls.m_Calls.Array.size
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7245428943005416994, guid: ac386fd41675d5b47bbd6996276a38fd, type: 3}
       propertyPath: afterSuccess.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
@@ -72372,7 +72082,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7245428943005416994, guid: ac386fd41675d5b47bbd6996276a38fd, type: 3}
       propertyPath: afterSuccess.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
-      value: 6
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7245428943005416994, guid: ac386fd41675d5b47bbd6996276a38fd, type: 3}
       propertyPath: afterSuccess.m_PersistentCalls.m_Calls.Array.data[2].m_Mode
@@ -72389,7 +72099,7 @@ PrefabInstance:
     - target: {fileID: 7245428943005416994, guid: ac386fd41675d5b47bbd6996276a38fd, type: 3}
       propertyPath: afterSuccess.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
-      objectReference: {fileID: 875205953}
+      objectReference: {fileID: 0}
     - target: {fileID: 7245428943005416994, guid: ac386fd41675d5b47bbd6996276a38fd, type: 3}
       propertyPath: afterSuccess.m_PersistentCalls.m_Calls.Array.data[2].m_Target
       value: 
@@ -72420,7 +72130,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7245428943005416994, guid: ac386fd41675d5b47bbd6996276a38fd, type: 3}
       propertyPath: afterSuccess.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
-      value: SetActive
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 7245428943005416994, guid: ac386fd41675d5b47bbd6996276a38fd, type: 3}
       propertyPath: afterSuccess.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
@@ -72432,11 +72142,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7245428943005416994, guid: ac386fd41675d5b47bbd6996276a38fd, type: 3}
       propertyPath: afterSuccess.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: GalleryController, NFTPort.Samples.Playground
+      value: GalleryController, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 7245428943005416994, guid: ac386fd41675d5b47bbd6996276a38fd, type: 3}
       propertyPath: afterSuccess.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
-      value: UnityEngine.GameObject, UnityEngine
+      value: Gallery, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 7245428943005416994, guid: ac386fd41675d5b47bbd6996276a38fd, type: 3}
       propertyPath: afterSuccess.m_PersistentCalls.m_Calls.Array.data[2].m_TargetAssemblyTypeName
@@ -72452,7 +72162,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7245428943005416994, guid: ac386fd41675d5b47bbd6996276a38fd, type: 3}
       propertyPath: afterSuccess.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.Object, UnityEngine
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 7245428943005416994, guid: ac386fd41675d5b47bbd6996276a38fd, type: 3}
       propertyPath: afterSuccess.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
@@ -107178,6 +106888,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 8904510561760321222, guid: 1cd78a0a2133efa4a8b1b517cce8d364, type: 3}
+      propertyPath: output
+      value: 
+      objectReference: {fileID: 1182330517}
     - target: {fileID: 8904510562570783798, guid: 1cd78a0a2133efa4a8b1b517cce8d364, type: 3}
       propertyPath: m_Name
       value: Custom Mint Jump PreFab
@@ -108496,7 +108210,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -96.86508, y: -117.45094}
+  m_AnchoredPosition: {x: -96.86499, y: -117.45093}
   m_SizeDelta: {x: 137.73022, y: 21.901901}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1430439951
@@ -159010,31 +158724,31 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8904510562570783799, guid: 1cd78a0a2133efa4a8b1b517cce8d364, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.8214769
+      value: 0.82630974
       objectReference: {fileID: 0}
     - target: {fileID: 8904510562570783799, guid: 1cd78a0a2133efa4a8b1b517cce8d364, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0
+      value: 0.0031083669
       objectReference: {fileID: 0}
     - target: {fileID: 8904510562570783799, guid: 1cd78a0a2133efa4a8b1b517cce8d364, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.5702418
+      value: -0.5631462
       objectReference: {fileID: 0}
     - target: {fileID: 8904510562570783799, guid: 1cd78a0a2133efa4a8b1b517cce8d364, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0
+      value: 0.00829835
       objectReference: {fileID: 0}
     - target: {fileID: 8904510562570783799, guid: 1cd78a0a2133efa4a8b1b517cce8d364, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
+      value: 0.83
       objectReference: {fileID: 0}
     - target: {fileID: 8904510562570783799, guid: 1cd78a0a2133efa4a8b1b517cce8d364, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: -69.534
+      value: -68.546
       objectReference: {fileID: 0}
     - target: {fileID: 8904510562570783799, guid: 1cd78a0a2133efa4a8b1b517cce8d364, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
+      value: 0.585
       objectReference: {fileID: 0}
     - target: {fileID: 8904510562672740403, guid: 1cd78a0a2133efa4a8b1b517cce8d364, type: 3}
       propertyPath: metadata.name
